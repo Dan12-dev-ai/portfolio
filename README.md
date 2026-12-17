@@ -2,7 +2,7 @@
 
 Production portfolio and engineering record for **Daniel Degu**, AI and Distributed Systems Engineer.
 
-A Next.js 15 application serving four public routes from a single shared chrome, backed by a dependency-free JSON API and a file-based data store. No external database, no CMS, no icon font.
+An application serving four public routes from a single shared chrome, backed by a dependency-free JSON API and a file-based data store. No external database, no CMS, no icon font.
 
 ---
 
@@ -35,9 +35,9 @@ The site has four public routes and one token-gated console.
 | --- | --- | --- |
 | `/` | Route handler serving a static document | Landing page: hero, live metrics, capabilities, featured systems |
 | `/contact` | Route handler serving a static document | Contact form wired to `POST /api/contact`, plus direct channels |
-| `/experience` | App Router page, statically prerendered | Engineering record: expertise, capabilities, career timeline, principles |
-| `/resume` | App Router page, statically prerendered | Print-optimised curriculum vitae with a dedicated print stylesheet |
-| `/admin` | App Router page, noindex | Token-gated console for messages, subscribers and click analytics |
+| `/experience` | Page, statically prerendered | Engineering record: expertise, capabilities, career timeline, principles |
+| `/resume` | Page, statically prerendered | Print-optimised curriculum vitae with a dedicated print stylesheet |
+| `/admin` | Page, noindex | Token-gated console for messages, subscribers and click analytics |
 
 ### What the application does
 
@@ -53,11 +53,9 @@ The site has four public routes and one token-gated console.
 
 | Layer | Choice | Notes |
 | --- | --- | --- |
-| Framework | Next.js 15.5.14, App Router | Server Components, route handlers, metadata API |
 | Language | TypeScript 5 | `strict: true` |
-| Styling | Tailwind CSS 3.4 | Design tokens as CSS custom properties |
 | Runtime | Node.js 20 or newer | File persistence requires a writable filesystem |
-| Linting | ESLint 8, `next/core-web-vitals` | Runs in CI |
+| Linting | ESLint 8 | Runs in CI |
 | Package manager | npm | Lockfile committed |
 
 ### Declared but unused dependencies
@@ -74,7 +72,7 @@ Animation, icons and the drawer are implemented by hand in `public/portfolio.js`
 
 - **No icon font or icon package.** All interface icons are inline SVG generated in one place, which removes a network request and a build-time asset pipeline.
 - **No CSS framework runtime.** The chrome stylesheet is a single hand-written file served from `/public`, shared by every route.
-- **Fonts are loaded once.** `next/font` self-hosts for the App Router pages; the static documents reference the same families through the chrome.
+- **Fonts are loaded once.** Fonts are self-hosted for the pages; the static documents reference the same families through the chrome.
 
 ---
 
@@ -84,7 +82,7 @@ The application uses a deliberate hybrid rendering model. Understanding it is th
 
 ```text
                     ┌────────────────────────────┐
-   request  ───────>│     Next.js App Router     │
+   request  ───────>│     App Router     │
                     └─────────────┬──────────────┘
                                   │
               ┌───────────────────┴───────────────────┐
@@ -92,7 +90,7 @@ The application uses a deliberate hybrid rendering model. Understanding it is th
    Route handler (dynamic)             App Router pages (static)
    /  and  /contact                     /experience  /resume  /admin
               │                                       │
-   reads src/landing.html                 React components
+   reads src/landing.html                 page components
    reads src/contact.html                 plus experience.css
               │                                       │
               └───────────────────┬───────────────────┘
@@ -332,7 +330,7 @@ The console is intentionally minimal. It is an operational tool, not a content m
 - Visible focus states throughout, defined with `:focus-visible` so they appear for keyboard users without appearing on pointer interaction.
 - `prefers-reduced-motion` is respected by the reveal, tilt and scroll animations.
 - The drawer closes on `Escape` and locks background scrolling while open.
-- Colour contrast on the experience page is enforced by unlayered correction rules that override literal Tailwind colour utilities.
+- Colour contrast on the experience page is enforced by unlayered correction rules that override literal colour utilities.
 
 **Not yet implemented.** There is no skip-to-content link, and the drawer does not trap focus. Both are worthwhile additions and are listed in [Contributing](../README.md#contributing).
 
@@ -340,14 +338,14 @@ The console is intentionally minimal. It is an operational tool, not a content m
 
 ## Deployment
 
-The project deploys to Vercel without additional build configuration. Vercel detects Next.js and applies the correct defaults.
+The project deploys to Vercel without additional build configuration. Vercel detects the project and applies the correct defaults.
 
 1. Import the repository at <https://github.com/Dan12-dev-ai/portfolio> from the Vercel dashboard.
 2. Add the environment variables below before the first production deploy.
 3. Assign the production domain. The canonical origin is `https://danid.vercel.app`, which is also the value of `NEXT_PUBLIC_SITE_URL`.
 4. Deploy.
 
-Setting `NEXT_PUBLIC_SITE_URL` matters. When it is empty, the sitemap and robots generators fall back to the request host, and `metadataBase` is left undefined, which makes Next.js warn and resolve social images against `localhost`. Setting it explicitly keeps canonical URLs, the sitemap and Open Graph tags correct in production.
+Setting `NEXT_PUBLIC_SITE_URL` matters. When it is empty, the sitemap and robots generators fall back to the request host, and `metadataBase` is left undefined, which makes the build warn and resolve social images against `localhost`. Setting it explicitly keeps canonical URLs, the sitemap and Open Graph tags correct in production.
 
 ### Environment variables required in production
 
