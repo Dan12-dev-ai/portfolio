@@ -131,6 +131,20 @@ $experience = [
         ],
         'stack'   => ['Technical Leadership', 'Product Development', 'Digital Health', 'Partnerships'],
     ],
+    [
+        'role'    => 'AI Engineer',
+        'company' => 'Dedan AI',
+        'url'     => null,
+        'period'  => 'Present',
+        'summary' => 'Working as an AI Engineer at Dedan AI, building AI systems and software.',
+        'focus'   => [
+            'AI engineering',
+            'AI system development',
+            'Software engineering',
+            'Backend and API development',
+        ],
+        'stack'   => ['AI Engineering', 'Python', 'FastAPI', 'Software Development'],
+    ],
 ];
 
 /* ---------------------------------------------------------------------------

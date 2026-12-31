@@ -497,12 +497,9 @@ input, select, textarea {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: calc(var(--header-h) + 36px) 0 96px;
+    padding: calc(var(--header-h) + 40px) 0 110px;
     overflow: hidden;
-    background:
-        radial-gradient(58% 52% at 66% 30%, rgba(255, 138, 61, 0.16), transparent 62%),
-        radial-gradient(55% 60% at 22% 68%, rgba(59, 130, 246, 0.12), transparent 65%),
-        linear-gradient(180deg, #0C1520 0%, #10161F 46%, #1A191D 100%);
+    background: linear-gradient(180deg, #0B0D13 0%, #0F1018 55%, var(--bg) 100%);
 }
 
 .hero-bg {
@@ -512,70 +509,53 @@ input, select, textarea {
     overflow: hidden;
 }
 
+.hero-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: 0.55;
+}
+
+.hero-glow--one {
+    width: clamp(340px, 46vw, 680px);
+    aspect-ratio: 1;
+    top: -22%;
+    left: -8%;
+    background: radial-gradient(circle, rgba(138, 63, 252, 0.55), transparent 70%);
+}
+
+.hero-glow--two {
+    width: clamp(300px, 40vw, 580px);
+    aspect-ratio: 1;
+    right: -10%;
+    bottom: -18%;
+    background: radial-gradient(circle, rgba(53, 197, 232, 0.38), transparent 70%);
+}
+
+.hero-glow--three {
+    width: clamp(260px, 30vw, 440px);
+    aspect-ratio: 1;
+    top: 26%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: radial-gradient(circle, rgba(255, 138, 61, 0.16), transparent 70%);
+}
+
 .hero-grid-lines {
     position: absolute;
     inset: 0;
     background-image:
-        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-    background-size: 72px 72px;
-    -webkit-mask-image: radial-gradient(70% 70% at 50% 45%, #000 20%, transparent 78%);
-    mask-image: radial-gradient(70% 70% at 50% 45%, #000 20%, transparent 78%);
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 88px 88px;
+    -webkit-mask-image: radial-gradient(62% 58% at 50% 42%, #000 10%, transparent 80%);
+    mask-image: radial-gradient(62% 58% at 50% 42%, #000 10%, transparent 80%);
 }
 
-.hero-orb {
+.hero-fade {
     position: absolute;
-    width: clamp(120px, 15vw, 200px);
-    aspect-ratio: 1;
-    top: 15%;
-    right: 17%;
-    border-radius: 50%;
-    background: radial-gradient(circle at 36% 34%, #FFE3B8 0%, #FFB86B 32%, #FF8A3D 55%, #C2541B 82%, #7A2E0C 100%);
-    box-shadow:
-        0 0 70px rgba(255, 150, 70, 0.55),
-        0 0 160px rgba(255, 130, 50, 0.35),
-        inset -14px -18px 34px rgba(60, 20, 4, 0.45);
-    animation: orb-breathe 7s ease-in-out infinite;
-}
-
-.hero-shape {
-    position: absolute;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    background: linear-gradient(135deg, rgba(255, 138, 61, 0.22), rgba(20, 27, 38, 0.72));
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
-}
-
-.hero-shape--cube-a {
-    width: clamp(110px, 14vw, 190px);
-    aspect-ratio: 1;
-    top: 17%;
-    left: 10%;
-    border-radius: 18px;
-    transform: rotate(-14deg);
-    animation: drift-a 11s ease-in-out infinite;
-}
-
-.hero-shape--cube-b {
-    width: clamp(140px, 19vw, 260px);
-    aspect-ratio: 1;
-    bottom: 12%;
-    right: 8%;
-    border-radius: 24px;
-    background: linear-gradient(135deg, rgba(59, 130, 246, 0.18), rgba(16, 21, 30, 0.8));
-    transform: rotate(18deg);
-    animation: drift-b 13s ease-in-out infinite;
-}
-
-.hero-shape--ring {
-    width: clamp(90px, 11vw, 150px);
-    aspect-ratio: 1;
-    bottom: 22%;
-    left: 16%;
-    border-radius: 50%;
-    background: transparent;
-    border: 1px solid rgba(53, 197, 232, 0.35);
-    box-shadow: none;
-    animation: drift-a 9s ease-in-out infinite reverse;
+    inset: 0;
+    background: radial-gradient(70% 60% at 50% 48%, transparent 40%, rgba(8, 8, 12, 0.55) 100%);
 }
 
 .hero-inner {
@@ -591,32 +571,31 @@ input, select, textarea {
 
 .hero-portrait {
     position: relative;
-    width: clamp(168px, 21vw, 264px);
+    width: clamp(148px, 17vw, 212px);
     aspect-ratio: 1;
-    margin-bottom: -6px;
+    margin-bottom: 30px;
     z-index: 1;
-    animation: float-soft 8s ease-in-out infinite;
 }
 
 .hero-portrait::before {
     content: "";
     position: absolute;
-    inset: -14px;
+    inset: -10px;
     border-radius: 50%;
-    background: conic-gradient(from 210deg, var(--cyan), transparent 30%, var(--orange) 55%, transparent 75%, var(--purple-2));
-    opacity: 0.75;
-    filter: blur(6px);
-    animation: spin-slow 16s linear infinite;
+    background: conic-gradient(from 200deg, var(--purple-2), var(--cyan) 30%, transparent 52%, var(--orange) 78%, var(--purple-2));
+    opacity: 0.85;
+    filter: blur(5px);
+    animation: spin-slow 22s linear infinite;
 }
 
 .hero-portrait::after {
     content: "";
     position: absolute;
-    inset: -40px;
+    inset: -46px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 138, 61, 0.28), transparent 68%);
+    background: radial-gradient(circle, rgba(138, 63, 252, 0.24), transparent 68%);
     z-index: -1;
-    filter: blur(12px);
+    filter: blur(16px);
 }
 
 .hero-portrait img {
@@ -625,42 +604,42 @@ input, select, textarea {
     height: 100%;
     object-fit: cover;
     border-radius: 50%;
-    border: 2px solid rgba(255, 255, 255, 0.22);
-    box-shadow: 0 26px 60px rgba(0, 0, 0, 0.5);
+    border: 4px solid #14141C;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 24px 60px rgba(0, 0, 0, 0.55);
 }
 
 .hero-name {
     position: relative;
     z-index: 2;
-    font-size: clamp(2.55rem, 7.6vw, 6.6rem);
+    font-size: clamp(2.35rem, 6.2vw, 5.5rem);
     font-weight: 600;
-    line-height: 0.96;
-    letter-spacing: -0.03em;
+    line-height: 1.02;
+    letter-spacing: -0.025em;
     text-transform: uppercase;
     color: var(--ink);
-    text-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+    text-shadow: 0 12px 42px rgba(0, 0, 0, 0.5);
     text-wrap: balance;
 }
 
 .hero-role {
-    margin-top: 22px;
+    margin-top: 24px;
     font-family: var(--font-mono);
-    font-size: clamp(0.72rem, 1.35vw, 1rem);
-    letter-spacing: 0.12em;
-    line-height: 1.9;
+    font-size: clamp(0.68rem, 1.05vw, 0.82rem);
+    letter-spacing: 0.17em;
+    line-height: 2;
     text-transform: uppercase;
-    color: #fff;
-    max-width: 880px;
+    color: rgba(255, 255, 255, 0.68);
+    max-width: 900px;
 }
 
 .hero-quote {
-    margin-top: 16px;
-    max-width: 640px;
-    font-size: clamp(1rem, 1.55vw, 1.2rem);
+    margin-top: 22px;
+    max-width: 600px;
+    font-size: clamp(1rem, 1.45vw, 1.12rem);
     font-weight: 300;
     font-style: italic;
-    line-height: 1.7;
-    color: var(--text);
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.62);
     text-wrap: balance;
 }
 
@@ -669,28 +648,31 @@ input, select, textarea {
     flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
-    margin-top: 26px;
+    margin-top: 32px;
 }
 
 .social-pill {
     display: inline-flex;
     align-items: center;
-    gap: 7px;
-    padding: 8px 14px;
-    border: 1px solid rgba(255, 255, 255, 0.22);
+    gap: 8px;
+    padding: 10px 17px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: 999px;
     font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.08em;
+    font-size: 11.5px;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
     color: #fff;
-    background: rgba(10, 15, 22, 0.35);
-    transition: border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    background: rgba(255, 255, 255, 0.04);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    transition: border-color 0.25s ease, color 0.25s ease, transform 0.25s ease, background 0.25s ease;
 }
 
 .social-pill:hover {
     border-color: var(--cyan);
     color: var(--cyan);
+    background: rgba(53, 197, 232, 0.08);
     transform: translateY(-2px);
 }
 
@@ -1370,12 +1352,6 @@ input, select, textarea {
     font-family: var(--font-mono);
     font-size: 13px;
     color: #fff;
-}
-
-.exp-focus li::before {
-    content: "// ";
-    color: #fff;
-    opacity: 0.65;
 }
 
 .exp-stack {

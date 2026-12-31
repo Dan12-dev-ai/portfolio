@@ -4,4 +4,4 @@ Disallow: /backend/
 Disallow: /config/
 Disallow: /includes/
 
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://danid.vercel.app/sitemap.xml

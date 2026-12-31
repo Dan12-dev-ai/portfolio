@@ -64,11 +64,11 @@ require __DIR__ . '/includes/header.php';
      ====================================================================== -->
 <section class="hero" id="home" aria-labelledby="hero-name">
     <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow--one"></div>
+        <div class="hero-glow hero-glow--two"></div>
+        <div class="hero-glow hero-glow--three"></div>
         <div class="hero-grid-lines"></div>
-        <div class="hero-orb"></div>
-        <div class="hero-shape hero-shape--cube-a"></div>
-        <div class="hero-shape hero-shape--cube-b"></div>
-        <div class="hero-shape hero-shape--ring"></div>
+        <div class="hero-fade"></div>
     </div>
 
     <div class="hero-inner">
@@ -93,16 +93,16 @@ require __DIR__ . '/includes/header.php';
 
         <div class="hero-social">
             <a class="social-pill" href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer">
-                <span aria-hidden="true">//</span> LinkedIn <span aria-hidden="true">↗</span>
+                LinkedIn <span aria-hidden="true">↗</span>
             </a>
             <a class="social-pill" href="<?= e(GITHUB_URL) ?>" target="_blank" rel="noopener noreferrer">
-                <span aria-hidden="true">//</span> GitHub <span aria-hidden="true">↗</span>
+                GitHub <span aria-hidden="true">↗</span>
             </a>
             <a class="social-pill" href="mailto:<?= e(CONTACT_EMAIL) ?>">
-                <span aria-hidden="true">//</span> Email
+                Email
             </a>
             <a class="social-pill" href="<?= e(COMPANY_URL) ?>" target="_blank" rel="noopener noreferrer">
-                <span aria-hidden="true">//</span> ENDOD <span aria-hidden="true">↗</span>
+                ENDOD <span aria-hidden="true">↗</span>
             </a>
         </div>
     </div>
@@ -206,7 +206,7 @@ require __DIR__ . '/includes/header.php';
                     >
                 </div>
                 <div class="featured-meta">
-                    <p class="mono-label"><span aria-hidden="true">//</span> featured project</p>
+                    <p class="mono-label">featured project</p>
                     <h3 class="featured-title" id="featured-title"><?= e($featuredProject['name']) ?></h3>
                     <p class="featured-role"><?= e($featuredProject['role']) ?></p>
                     <p class="featured-desc"><?= e($featuredProject['description']) ?></p>
@@ -233,7 +233,7 @@ require __DIR__ . '/includes/header.php';
                     data-filter="<?= e($key) ?>"
                     aria-pressed="<?= $key === 'all' ? 'true' : 'false' ?>"
                 >
-                    <?= e($label) ?><sup class="filter-count"><?= str_pad((string) $filterCounts[$key], 2, '0', STR_PAD_LEFT) ?></sup>
+                    <?= e($label) ?><sup class="filter-count"><?= (int) $filterCounts[$key] ?></sup>
                 </button>
             <?php endforeach; ?>
         </div>
@@ -334,7 +334,7 @@ require __DIR__ . '/includes/header.php';
                             <div class="exp-panel-content">
                                 <p><?= e($job['summary']) ?></p>
 
-                                <p class="exp-focus-label">// focus</p>
+                                <p class="exp-focus-label">focus</p>
                                 <ul class="exp-focus">
                                     <?php foreach ($job['focus'] as $focus): ?>
                                         <li><?= e($focus) ?></li>
@@ -370,7 +370,7 @@ require __DIR__ . '/includes/header.php';
     <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
         <div class="container">
             <div class="section-head reveal">
-                <p class="mono-label"><span aria-hidden="true">//</span> testimonials</p>
+                <p class="mono-label">testimonials</p>
                 <h2 class="section-title" id="testimonials-title"><span class="weight-light">Kind</span> Words</h2>
             </div>
 
@@ -422,7 +422,7 @@ require __DIR__ . '/includes/header.php';
             <p class="modal-role" data-modal-role></p>
             <p class="modal-details" data-modal-details></p>
             <div class="modal-stack">
-                <p class="modal-stack-title">// stack &amp; focus</p>
+                <p class="modal-stack-title">stack &amp; focus</p>
                 <div class="skill-list" data-modal-stack></div>
             </div>
             <div class="modal-actions" data-modal-actions></div>

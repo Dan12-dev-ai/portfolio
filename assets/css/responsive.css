@@ -208,29 +208,9 @@
         padding-bottom: 86px;
     }
 
-    .hero-orb {
-        top: 12%;
-        right: 8%;
-        opacity: 0.85;
-    }
-
-    .hero-shape--cube-a {
-        left: 4%;
-        top: 13%;
-    }
-
-    .hero-shape--cube-b {
-        right: 3%;
-        bottom: 10%;
-    }
-
-    .hero-shape--ring {
-        left: 8%;
-        bottom: 24%;
-    }
-
     .hero-portrait {
-        width: clamp(150px, 42vw, 210px);
+        width: clamp(140px, 36vw, 190px);
+        margin-bottom: 24px;
     }
 
     .hero-role {

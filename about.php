@@ -60,9 +60,9 @@ $coreCapabilities = [
 ];
 
 $buildItems = [
-    ['index' => '01', 'title' => 'Intelligent software infrastructure', 'text' => 'Scalable backend and full-stack systems that connect models, services, and data into one reliable product.'],
-    ['index' => '02', 'title' => 'Distributed AI agent systems', 'text' => 'Architectures where specialised agents coordinate, exchange context, and complete complex workflows together.'],
-    ['index' => '03', 'title' => 'Digital health platforms', 'text' => 'Integrated infrastructure through ENDOD DIGITAL HEALTH that links healthcare, fitness, and wellness services.'],
+    ['title' => 'Intelligent software infrastructure', 'text' => 'Scalable backend and full-stack systems that connect models, services, and data into one reliable product.'],
+    ['title' => 'Distributed AI agent systems', 'text' => 'Architectures where specialised agents coordinate, exchange context, and complete complex workflows together.'],
+    ['title' => 'Digital health platforms', 'text' => 'Integrated infrastructure through ENDOD DIGITAL HEALTH that links healthcare, fitness, and wellness services.'],
 ];
 
 $pillars = [
@@ -93,7 +93,7 @@ require __DIR__ . '/includes/header.php';
 <section class="page-hero" id="top" aria-labelledby="about-title">
     <div class="container page-hero-grid">
         <div>
-            <p class="mono-label"><span aria-hidden="true">//</span> about</p>
+            <p class="mono-label">about</p>
             <h1 class="page-title" id="about-title"><span class="weight-light">About</span> Daniel</h1>
             <p class="page-role">Software Engineer · Distributed AI Systems Developer · Technology Entrepreneur</p>
             <p class="page-lead">
@@ -101,9 +101,9 @@ require __DIR__ . '/includes/header.php';
                 in building intelligent, distributed, and scalable software systems.
             </p>
             <div class="hero-social hero-social--left">
-                <a class="social-pill" href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">//</span> LinkedIn <span aria-hidden="true">↗</span></a>
-                <a class="social-pill" href="<?= e(GITHUB_URL) ?>" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">//</span> GitHub <span aria-hidden="true">↗</span></a>
-                <a class="social-pill" href="mailto:<?= e(CONTACT_EMAIL) ?>"><span aria-hidden="true">//</span> Email</a>
+                <a class="social-pill" href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a class="social-pill" href="<?= e(GITHUB_URL) ?>" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                <a class="social-pill" href="mailto:<?= e(CONTACT_EMAIL) ?>">Email</a>
             </div>
         </div>
 
@@ -119,7 +119,6 @@ require __DIR__ . '/includes/header.php';
 <section class="section" id="introduction" aria-labelledby="intro-title">
     <div class="container">
         <div class="section-head reveal">
-            <p class="mono-label"><span aria-hidden="true">//</span> 01</p>
             <h2 class="section-title" id="intro-title"><span class="weight-light">Professional</span> Introduction</h2>
         </div>
 
@@ -183,7 +182,6 @@ require __DIR__ . '/includes/header.php';
 <section class="section section--line" id="journey" aria-labelledby="journey-title">
     <div class="container">
         <div class="section-head reveal">
-            <p class="mono-label"><span aria-hidden="true">//</span> 02</p>
             <h2 class="section-title" id="journey-title"><span class="weight-light">My</span> Engineering Journey</h2>
         </div>
 
@@ -209,7 +207,7 @@ require __DIR__ . '/includes/header.php';
             </div>
 
             <aside class="info-card reveal" style="--reveal-delay: .08s" aria-label="Journey focus">
-                <p class="info-index">// focus</p>
+                <p class="info-index">focus</p>
                 <h3 class="info-card-title">Where engineering and entrepreneurship meet.</h3>
                 <p class="info-card-text">
                     The same system thinking applies to software and to companies: clear structure, reliable parts,
@@ -233,7 +231,6 @@ require __DIR__ . '/includes/header.php';
 <section class="section section--line" id="expertise" aria-labelledby="expertise-title">
     <div class="container">
         <div class="section-head reveal">
-            <p class="mono-label"><span aria-hidden="true">//</span> 03</p>
             <h2 class="section-title" id="expertise-title"><span class="weight-light">Technical</span> Expertise</h2>
             <p class="section-lead">
                 These are the areas I work in and study. They describe focus, not a claim of mastery in every item.
@@ -263,7 +260,7 @@ require __DIR__ . '/includes/header.php';
         </div>
 
         <div class="core-capabilities reveal">
-            <p class="core-capabilities-title">// core capabilities</p>
+            <p class="core-capabilities-title">core capabilities</p>
             <ul class="skill-list" aria-label="Core capabilities">
                 <?php foreach ($coreCapabilities as $capability): ?>
                     <li class="skill-chip"><?= e($capability) ?></li>
@@ -279,14 +276,12 @@ require __DIR__ . '/includes/header.php';
 <section class="section section--line" id="what-i-build" aria-labelledby="build-title">
     <div class="container">
         <div class="section-head reveal">
-            <p class="mono-label"><span aria-hidden="true">//</span> 04</p>
             <h2 class="section-title" id="build-title"><span class="weight-light">What I</span> Build</h2>
         </div>
 
         <div class="build-grid">
-            <?php foreach ($buildItems as $item): ?>
-                <article class="info-card reveal" style="--reveal-delay: <?= number_format(((int) $item['index'] - 1) * 0.07, 2) ?>s">
-                    <span class="info-index">// <?= e($item['index']) ?></span>
+            <?php foreach ($buildItems as $index => $item): ?>
+                <article class="info-card reveal" style="--reveal-delay: <?= number_format($index * 0.07, 2) ?>s">
                     <h3 class="info-card-title"><?= e($item['title']) ?></h3>
                     <p class="info-card-text"><?= e($item['text']) ?></p>
                 </article>
@@ -301,7 +296,6 @@ require __DIR__ . '/includes/header.php';
 <section class="section section--line" id="leadership" aria-labelledby="leadership-title">
     <div class="container">
         <div class="section-head reveal">
-            <p class="mono-label"><span aria-hidden="true">//</span> 05</p>
             <h2 class="section-title" id="leadership-title"><span class="weight-light">Leadership &amp;</span> Entrepreneurship</h2>
             <p class="section-lead">
                 <?= e(COMPANY_NAME) ?> is a central part of my professional journey. I lead the company as Chief
@@ -332,7 +326,7 @@ require __DIR__ . '/includes/header.php';
             <div class="pillars">
                 <?php foreach ($pillars as $index => $pillar): ?>
                     <div class="pillar">
-                        <h4 class="pillar-title"><span class="pillar-index" aria-hidden="true"><?= str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT) ?></span> <?= e($pillar[0]) ?></h4>
+                        <h4 class="pillar-title"><?= e($pillar[0]) ?></h4>
                         <p class="pillar-text"><?= e($pillar[1]) ?></p>
                     </div>
                 <?php endforeach; ?>
@@ -347,7 +341,6 @@ require __DIR__ . '/includes/header.php';
 <section class="section section--line" id="philosophy" aria-labelledby="philosophy-title">
     <div class="container">
         <div class="section-head reveal">
-            <p class="mono-label"><span aria-hidden="true">//</span> 06</p>
             <h2 class="section-title" id="philosophy-title"><span class="weight-light">Engineering</span> Philosophy</h2>
             <p class="section-lead">How I approach the work.</p>
         </div>
@@ -355,7 +348,6 @@ require __DIR__ . '/includes/header.php';
         <div class="philosophy-grid">
             <?php foreach ($philosophy as $index => $statement): ?>
                 <div class="philosophy-item reveal" style="--reveal-delay: <?= number_format(($index % 3) * 0.06, 2) ?>s">
-                    <span class="philosophy-index" aria-hidden="true">// <?= str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT) ?></span>
                     <p class="philosophy-text"><?= e($statement) ?></p>
                 </div>
             <?php endforeach; ?>
@@ -368,7 +360,7 @@ require __DIR__ . '/includes/header.php';
      ====================================================================== -->
 <section class="quote-section" id="vision" aria-labelledby="vision-title">
     <div class="quote-inner reveal">
-        <p class="mono-label"><span aria-hidden="true">//</span> 07 · future vision</p>
+        <p class="mono-label">future vision</p>
         <h2 class="visually-hidden" id="vision-title">Future Vision</h2>
         <blockquote class="vision-quote">
             &ldquo;My long-term vision is to contribute to the development of intelligent software infrastructure and

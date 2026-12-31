@@ -1,14 +1,19 @@
 # Daniel Degu Demelash — Portfolio
 
-A dark, premium portfolio for Daniel Degu Demelash (Software Engineer, Distributed AI Systems Developer, Technology Entrepreneur, CEO at ENDOD DIGITAL HEALTH).
+A dark, premium portfolio for Daniel Degu Demelash (Software Engineer, Distributed AI Systems Developer, Technology Entrepreneur, CEO at ENDOD DIGITAL HEALTH, and AI Engineer at Dedan AI).
 
 Built with plain HTML5, CSS3, vanilla JavaScript, and PHP 8+. No frameworks, no build step, no database.
 
-The design follows the composition and visual rhythm of a reference portfolio: dark charcoal base (`#1A191D`), Poppins and Roboto Mono type, a fixed monospace navigation with numbers, a full-screen hero with an original glowing-orb scene, three overlapping bordered expertise cards, a large quotation band, a "My Work" section with filters and project covers, purple experience bars, a black contact panel with a purple form tile, optional coloured testimonial tiles, and a minimal footer with a scroll-to-top button. All code, text, images, and graphics are original.
+The design uses a dark charcoal base (`#1A191D`), Poppins and Roboto Mono type, a fixed monospace navigation, a clean full-screen hero with a soft gradient background and portrait ring, three overlapping bordered expertise cards, a large quotation band, a "My Work" section with filters and project covers, purple experience bars, a black contact panel with a purple form tile, optional coloured testimonial tiles, and a minimal footer with a scroll-to-top button. All code, text, images, and graphics are original.
+
+## Live site
+
+- Vercel: https://danid.vercel.app
+- Repository: https://github.com/Dan12-dev-ai/portfolio
 
 ## Pages
 
-- `index.php` — Home: hero (portrait, name, title, intro quote, social links), My Expertise, Personal Philosophy quote, My Work (featured ENDOD project + filters + project grid + detail dialogs), Professional Experience, optional Testimonials, Contact band with form.
+- `index.php` — Home: hero (portrait, name, title, intro quote, social links), My Expertise, Personal Philosophy quote, My Work (featured ENDOD project + filters + project grid + detail dialogs), Professional Experience (ENDOD DIGITAL HEALTH and Dedan AI), optional Testimonials, Contact band with form.
 - `about.php` — About: hero with portrait, Professional Introduction, My Engineering Journey, Technical Expertise (areas A–E + core capabilities), What I Build, Leadership & Entrepreneurship (ENDOD + 7 pillars), Engineering Philosophy, Future Vision, contact band.
 - `contact.php` — Contact: intro hero, contact band with direct links and the same secure form.
 
@@ -20,9 +25,11 @@ The "Featured In" section is omitted on purpose: there are no verified features 
 index.php                      Home page
 about.php                      About page
 contact.php                    Contact page
-config/config.php              Site settings, placeholders, CSRF/session helpers
+api/index.php                  Vercel PHP entry point and page router
+vercel.json                    Vercel runtime, rewrites, and security headers
+config/config.php              Site settings, CSRF/session helpers
 config/content.php             Editable data: projects, experience, testimonials
-includes/header.php            Shared <head>, navigation, opens <main>
+includes/header.php            Shared <head>, navigation, opens schema data
 includes/footer.php            Shared footer, scroll-to-top button, script tag
 includes/contact-section.php   Contact band (links + secure form)
 backend/contact-handler.php    Contact form endpoint
@@ -41,15 +48,36 @@ robots.txt / sitemap.xml       Search engine files
 
 ## Setup
 
-1. Edit `config/config.php` and replace the placeholders:
-   - `SITE_URL` — your domain, for example `https://your-domain.com` (no trailing slash)
+1. Edit `config/config.php` if needed:
+   - `SITE_URL` — public site URL, no trailing slash (currently `https://danid.vercel.app`)
    - `CONTACT_EMAIL` — the address that receives contact messages
-   - `CONTACT_FROM_EMAIL` — a sender address on your domain
-   - `LINKEDIN_URL`, `GITHUB_URL` — your profiles
-   - `APP_SECRET` — a long random string (signs the form timestamp)
-2. Update the domain in `robots.txt` and `sitemap.xml`.
+   - `CONTACT_FROM_EMAIL` — a sender address on the site domain
+   - `LINKEDIN_URL`, `GITHUB_URL` — profiles
+   - `APP_SECRET` — a long random string that signs the form timestamp
+2. Update the domain in `robots.txt` and `sitemap.xml` when the domain changes.
 3. Optional: edit `config/content.php` to update project status, descriptions, stack lists, and experience focus areas.
-4. Upload the folder to a PHP 8+ host. No database is needed.
+4. Deploy to any PHP 8+ host, or push to `main` for Vercel. No database is needed.
+
+## Deploy on Vercel
+
+Vercel does not include an official PHP runtime. This project uses the community runtime `vercel-php@0.9.0` (PHP 8.5).
+
+- `vercel.json` sets `framework` to `null`, runs `api/index.php` as a function, and rewrites page URLs to it. Static files in `assets/` are served directly.
+- `api/index.php` maps `/`, `/index.php`, `/about.php`, `/contact.php`, and `/backend/contact-handler.php` to the real files in the project root. Other paths return 404.
+- `config/` and `includes/` are rewritten to the router, so they return 404 instead of exposing source files.
+
+Deploy with the Vercel CLI:
+
+```bash
+vercel            # preview
+vercel --prod     # production
+```
+
+Or push to `main`; the Vercel project `daniport` is connected to this repository.
+
+### Contact form on Vercel
+
+The form still validates input and sends mail with PHP `mail()`. Serverless functions on Vercel do not include a local mail server, so `mail()` fails there. The form then shows the friendly error with the direct email address (`danieldegu909@gmail.com`). To send mail from Vercel, connect an email service (for example Resend, Brevo, or an SMTP relay) in `backend/contact-handler.php`.
 
 ## Content rules in this project
 

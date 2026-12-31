@@ -42,7 +42,7 @@ $subjects = [
 <section class="contact-band" id="contact" aria-labelledby="contact-title">
     <div class="contact-grid">
         <div class="contact-panel reveal">
-            <p class="mono-label"><span aria-hidden="true">//</span> contact</p>
+            <p class="mono-label">contact</p>
             <h2 class="contact-title" id="contact-title">Let&rsquo;s Build Something <span class="text-cyan">Meaningful.</span></h2>
             <p class="contact-text">
                 Interested in engineering, distributed intelligence, technology innovation, or strategic
@@ -52,10 +52,10 @@ $subjects = [
             <a class="contact-email" href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a>
 
             <ul class="contact-links" aria-label="Direct links">
-                <li><a href="mailto:<?= e(CONTACT_EMAIL) ?>"><span class="link-slash" aria-hidden="true">//</span> email</a></li>
-                <li><a href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer"><span class="link-slash" aria-hidden="true">//</span> linkedin <span aria-hidden="true">↗</span></a></li>
-                <li><a href="<?= e(GITHUB_URL) ?>" target="_blank" rel="noopener noreferrer"><span class="link-slash" aria-hidden="true">//</span> github <span aria-hidden="true">↗</span></a></li>
-                <li><a href="<?= e(COMPANY_URL) ?>" target="_blank" rel="noopener noreferrer"><span class="link-slash" aria-hidden="true">//</span> endod-health.com <span aria-hidden="true">↗</span></a></li>
+                <li><a href="mailto:<?= e(CONTACT_EMAIL) ?>">email</a></li>
+                <li><a href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer">linkedin <span aria-hidden="true">↗</span></a></li>
+                <li><a href="<?= e(GITHUB_URL) ?>" target="_blank" rel="noopener noreferrer">github <span aria-hidden="true">↗</span></a></li>
+                <li><a href="<?= e(COMPANY_URL) ?>" target="_blank" rel="noopener noreferrer">endod-health.com <span aria-hidden="true">↗</span></a></li>
             </ul>
 
             <p class="contact-availability">
@@ -65,7 +65,7 @@ $subjects = [
         </div>
 
         <div class="contact-tile reveal" style="--reveal-delay: .08s">
-            <p class="mono-label mono-label--light"><span aria-hidden="true">//</span> send a message</p>
+            <p class="mono-label mono-label--light">send a message</p>
 
             <form class="contact-form" action="backend/contact-handler.php" method="post" data-contact-form aria-describedby="form-note">
                 <input type="hidden" name="csrf_token" value="<?= e($csrf) ?>">

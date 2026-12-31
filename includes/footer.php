@@ -17,7 +17,7 @@ declare(strict_types=1);
             </div>
 
             <nav class="footer-nav" aria-label="Footer">
-                <p class="footer-heading">// navigate</p>
+                <p class="footer-heading">navigate</p>
                 <ul>
                     <li><a href="index.php">Home</a></li>
                     <li><a href="about.php">About</a></li>
@@ -28,7 +28,7 @@ declare(strict_types=1);
             </nav>
 
             <div class="footer-social">
-                <p class="footer-heading">// connect</p>
+                <p class="footer-heading">connect</p>
                 <ul>
                     <li><a href="mailto:<?= e(CONTACT_EMAIL) ?>">Email</a></li>
                     <li><a href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
@@ -39,7 +39,7 @@ declare(strict_types=1);
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; <?= date('Y') ?> <span class="brand-dots" aria-hidden="true">//</span> <?= e(SITE_NAME) ?>. All rights reserved.</p>
+            <p>&copy; <?= date('Y') ?> <?= e(SITE_NAME) ?>. All rights reserved.</p>
             <p class="footer-built">Built with HTML, CSS, vanilla JavaScript, and PHP.</p>
             <a class="footer-top-link" href="#main" data-scroll-top>Back to top <span aria-hidden="true">↑</span></a>
         </div>

@@ -20,14 +20,14 @@ $canonicalPath   = $currentFile === 'index.php' ? '' : $currentFile;
 $canonical       = rtrim(SITE_URL, '/') . '/' . $canonicalPath;
 $ogImage         = rtrim(SITE_URL, '/') . '/assets/images/og-image.png';
 
-/* Reference-style navigation: link, number, label, and the page it belongs to. */
+/* Navigation: link, label, and the page it belongs to. */
 $navItems = [
-    ['href' => 'index.php#home',       'num' => '01', 'label' => 'home',       'page' => 'home',    'section' => 'home'],
-    ['href' => 'about.php',            'num' => '02', 'label' => 'about',      'page' => 'about',   'section' => ''],
-    ['href' => 'index.php#expertise',  'num' => '03', 'label' => 'expertise',  'page' => 'home',    'section' => 'expertise'],
-    ['href' => 'index.php#work',       'num' => '04', 'label' => 'work',       'page' => 'home',    'section' => 'work'],
-    ['href' => 'index.php#experience', 'num' => '05', 'label' => 'experience', 'page' => 'home',    'section' => 'experience'],
-    ['href' => 'contact.php',          'num' => '06', 'label' => 'contact',    'page' => 'contact', 'section' => 'contact'],
+    ['href' => 'index.php#home',       'label' => 'home',       'page' => 'home',    'section' => 'home'],
+    ['href' => 'about.php',            'label' => 'about',      'page' => 'about',   'section' => ''],
+    ['href' => 'index.php#expertise',  'label' => 'expertise',  'page' => 'home',    'section' => 'expertise'],
+    ['href' => 'index.php#work',       'label' => 'work',       'page' => 'home',    'section' => 'work'],
+    ['href' => 'index.php#experience', 'label' => 'experience', 'page' => 'home',    'section' => 'experience'],
+    ['href' => 'contact.php',          'label' => 'contact',    'page' => 'contact', 'section' => 'contact'],
 ];
 ?>
 <!DOCTYPE html>
@@ -95,7 +95,7 @@ $navItems = [
             </button>
 
             <a class="brand" href="index.php" aria-label="<?= e(SITE_NAME) ?> — home">
-                DanielDegu<span class="brand-dots" aria-hidden="true">.__</span>
+                DanielDegu
             </a>
 
             <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary">
@@ -120,8 +120,6 @@ $navItems = [
                                 data-nav-section="<?= e($item['section']) ?>"
                                 <?= $isActive ? 'aria-current="page"' : '' ?>
                             >
-                                <span class="nav-num" aria-hidden="true"><?= e($item['num']) ?></span>
-                                <span class="nav-slash" aria-hidden="true">//</span>
                                 <span class="nav-label"><?= e($item['label']) ?></span>
                             </a>
                         </li>

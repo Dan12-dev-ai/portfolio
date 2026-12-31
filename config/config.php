@@ -19,13 +19,13 @@ define('SITE_NAME', 'Daniel Degu Demelash');
 define('SITE_ROLE', 'Software Engineer | Distributed AI Systems Developer | Technology Entrepreneur');
 define('SITE_TITLE_HOME', 'Daniel Degu Demelash — Software Engineer & Technology Entrepreneur');
 define('SITE_DESCRIPTION', 'Portfolio of Daniel Degu Demelash — Software Engineer, Distributed AI Systems Developer, and CEO of ENDOD DIGITAL HEALTH. Exploring intelligent, distributed, and scalable software systems.');
-define('SITE_URL', 'https://your-domain.com'); // No trailing slash. Used for canonical and Open Graph URLs.
+define('SITE_URL', 'https://danid.vercel.app'); // No trailing slash. Used for canonical and Open Graph URLs.
 
 /* ---------------------------------------------------------------------------
  * Contact details (placeholders — replace with real values)
  * ------------------------------------------------------------------------ */
 define('CONTACT_EMAIL', 'danieldegu909@gmail.com');          // Where contact form messages are sent
-define('CONTACT_FROM_EMAIL', 'no-reply@your-domain.com');   // Envelope/From address for PHP mail()
+define('CONTACT_FROM_EMAIL', 'no-reply@danid.vercel.app');  // Envelope/From address for PHP mail()
 define('LINKEDIN_URL', 'https://www.linkedin.com/in/daniel-degu-0a086b3b3');
 define('GITHUB_URL', 'https://github.com/Dan12-dev-ai');
 
@@ -45,7 +45,7 @@ define('COMPANY_URL', 'https://endod-health.com/');
  * ------------------------------------------------------------------------ */
 define('SESSION_NAME', 'dd_portfolio_session');
 /* Change this to a long random string on your server. Used to sign form timestamps. */
-define('APP_SECRET', 'change-me-to-a-long-random-secret-string');
+define('APP_SECRET', '1f44c2a43116d7fad8d11f415e9a216d186c58cd913e3758dd9c872140e22784');
 define('FORM_MIN_SECONDS', 3);   // A human should need at least this long to fill the form
 define('FORM_MAX_SECONDS', 7200); // Reject very old form tokens (2 hours)
 define('RATE_LIMIT_SECONDS', 15); // Minimum gap between two messages from one session

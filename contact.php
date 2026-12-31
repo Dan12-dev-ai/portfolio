@@ -18,7 +18,7 @@ require __DIR__ . '/includes/header.php';
      ====================================================================== -->
 <section class="page-hero page-hero--compact" id="top" aria-labelledby="contact-page-title">
     <div class="container">
-        <p class="mono-label"><span aria-hidden="true">//</span> get in touch</p>
+        <p class="mono-label">get in touch</p>
         <h1 class="page-title" id="contact-page-title"><span class="weight-light">Get in</span> Touch</h1>
         <p class="page-lead">
             Whether it is engineering collaboration, a conversation about distributed AI systems, a partnership
