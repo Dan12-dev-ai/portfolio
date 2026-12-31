@@ -112,7 +112,7 @@ $projects = [
  * Professional experience
  *
  * Only verified roles belong here. Do not invent dates or employers.
- * "period" stays "Present" until real dates are confirmed.
+ * Use "Present" only for current roles, and real dates for past roles.
  * ------------------------------------------------------------------------ */
 $experience = [
     [
@@ -135,8 +135,8 @@ $experience = [
         'role'    => 'AI Engineer',
         'company' => 'Dedan AI',
         'url'     => null,
-        'period'  => 'Present',
-        'summary' => 'Working as an AI Engineer at Dedan AI, building AI systems and software.',
+        'period'  => 'June 2026 – September 2026',
+        'summary' => 'Worked as an AI Engineer at Dedan AI, building AI systems and software.',
         'focus'   => [
             'AI engineering',
             'AI system development',

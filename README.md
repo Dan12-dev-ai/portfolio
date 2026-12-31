@@ -1,6 +1,6 @@
 # Daniel Degu Demelash — Portfolio
 
-A dark, premium portfolio for Daniel Degu Demelash (Software Engineer, Distributed AI Systems Developer, Technology Entrepreneur, CEO at ENDOD DIGITAL HEALTH, and AI Engineer at Dedan AI).
+A dark, premium portfolio for Daniel Degu Demelash (Software Engineer, Distributed AI Systems Developer, Technology Entrepreneur, CEO at ENDOD DIGITAL HEALTH, and AI Engineer at Dedan AI, June 2026 – September 2026).
 
 Built with plain HTML5, CSS3, vanilla JavaScript, and PHP 8+. No frameworks, no build step, no database.
 
@@ -82,7 +82,7 @@ The form still validates input and sends mail with PHP `mail()`. Serverless func
 ## Content rules in this project
 
 - Work that is not live is marked honestly ("In progress", "Research & exploration — in progress"). Only ENDOD DIGITAL HEALTH has an external link.
-- Experience shows "Present" instead of invented dates.
+- Experience shows confirmed dates only. ENDOD DIGITAL HEALTH is current ("Present"); Dedan AI ran from June 2026 to September 2026.
 - Testimonials are off by default. The section is hidden until `$testimonials` in `config/content.php` has real, permitted quotes.
 - The profile photo is `assets/images/profile.jpg`. Replace it with a newer photo when you want.
 
