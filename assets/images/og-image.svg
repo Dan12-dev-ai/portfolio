@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Daniel Degu Demelash — Software Engineer and Technology Entrepreneur">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131A24"/>
+      <stop offset="1" stop-color="#1A191D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="14%" r="55%">
+      <stop offset="0" stop-color="#8A3FFC" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8A3FFC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <rect x="64" y="64" width="52" height="52" rx="14" fill="#8A3FFC" fill-opacity="0.16" stroke="#8A3FFC" stroke-opacity="0.5"/>
+  <text x="90" y="97" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="19" fill="#F5F7FA">DD</text>
+  <text x="134" y="97" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3" fill="#B9B5C2">PORTFOLIO</text>
+
+  <text x="64" y="290" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="64" letter-spacing="-1.5" fill="#F5F7FA">Daniel Degu Demelash</text>
+  <text x="64" y="346" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" fill="#35C5E8">Engineering Intelligent Systems.</text>
+  <text x="64" y="388" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" fill="#35C5E8">Building Technology That Matters.</text>
+
+  <rect x="64" y="424" width="460" height="1" fill="#FFFFFF" fill-opacity="0.14"/>
+
+  <text x="64" y="472" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="0.5" fill="#B9B5C2">Software Engineer · Distributed AI Systems Developer</text>
+  <text x="64" y="504" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="0.5" fill="#B9B5C2">Technology Entrepreneur</text>
+
+  <text x="64" y="566" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.5" fill="#8E8A99">CEO, ENDOD DIGITAL HEALTH · endod-health.com</text>
+
+  <!-- Swarm motif -->
+  <g transform="translate(990 330) scale(0.86)" fill="none">
+    <circle r="118" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <circle r="88" stroke="#8A3FFC" stroke-opacity="0.25" stroke-dasharray="3 8"/>
+    <path d="M0-92V0M80-46L0 0M80 46L0 0M0 92V0M-80 46L0 0M-80-46L0 0" stroke="#8A3FFC" stroke-opacity="0.45" stroke-width="1.4"/>
+    <circle r="30" fill="#101C30" stroke="#8A3FFC" stroke-opacity="0.7" stroke-width="1.6"/>
+    <circle r="12" fill="#8A3FFC" fill-opacity="0.22" stroke="#35C5E8" stroke-width="1.4"/>
+    <g fill="#0E1520" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.3">
+      <rect x="-22" y="-114" width="44" height="22" rx="8"/>
+      <rect x="60" y="-70" width="44" height="22" rx="8"/>
+      <rect x="60" y="48" width="44" height="22" rx="8"/>
+      <rect x="-22" y="92" width="44" height="22" rx="8"/>
+      <rect x="-104" y="48" width="44" height="22" rx="8"/>
+      <rect x="-104" y="-70" width="44" height="22" rx="8"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Distributed Agent Swarm Architecture cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171A24"/><stop offset="1" stop-color="#1B1A20"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%"><stop offset="0" stop-color="#FF8A3D" stop-opacity="0.30"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/></pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <text x="70" y="86" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="#FF8A3D">DISTRIBUTED AGENT SWARM</text>
+  <text x="1130" y="86" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.45">CONCEPT DIAGRAM</text>
+
+  <g transform="translate(600 350)">
+    <circle r="212" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.5"/>
+    <circle r="150" fill="none" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 10"/>
+    <g stroke="#FF8A3D" stroke-opacity="0.5" stroke-width="1.6">
+      <path d="M0-54L0-186"/><path d="M47-27L162-93"/><path d="M47 27L162 93"/><path d="M0 54L0 186"/><path d="M-47 27L-162 93"/><path d="M-47-27L-162-93"/>
+    </g>
+    <circle r="58" fill="#221D1A" stroke="#FF8A3D" stroke-width="2"/>
+    <circle r="30" fill="#FF8A3D" fill-opacity="0.22" stroke="#FFD0A8" stroke-width="1.6"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#F0E5DC" text-anchor="middle">
+      <g><rect x="-62" y="-214" width="124" height="38" rx="12" fill="#1D2230" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="0" y="-190">Planning</text></g>
+      <g><rect x="140" y="-114" width="124" height="38" rx="12" fill="#1D2230" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="202" y="-90">Research</text></g>
+      <g><rect x="140" y="72" width="124" height="38" rx="12" fill="#1D2230" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="202" y="96">Coding</text></g>
+      <g><rect x="-62" y="176" width="124" height="38" rx="12" fill="#1D2230" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="0" y="200">Execution</text></g>
+      <g><rect x="-264" y="72" width="124" height="38" rx="12" fill="#1D2230" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="-202" y="96">Memory</text></g>
+      <g><rect x="-264" y="-114" width="124" height="38" rx="12" fill="#1D2230" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="-202" y="-90">Evaluation</text></g>
+    </g>
+    <text x="0" y="6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#FFD0A8">CORE</text>
+  </g>
+
+  <text x="70" y="668" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="36" fill="#FFFFFF">AGENT SWARM</text>
+  <text x="70" y="702" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.55">ORCHESTRATOR · PLANNING · RESEARCH · CODING · EXECUTION · MEMORY · EVALUATION</text>
+</svg>

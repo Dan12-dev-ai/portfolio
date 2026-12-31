@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="ENDOD DIGITAL HEALTH cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14211F"/><stop offset="1" stop-color="#1B1A20"/></linearGradient>
+    <radialGradient id="glow" cx="78%" cy="22%" r="55%"><stop offset="0" stop-color="#25D0A6" stop-opacity="0.35"/><stop offset="1" stop-color="#25D0A6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/></pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <text x="70" y="86" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="#25D0A6">ENDOD DIGITAL HEALTH</text>
+  <text x="1130" y="86" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.45">HEALTH · FITNESS · WELLNESS</text>
+
+  <g transform="translate(600 330)">
+    <circle r="150" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+    <circle r="105" fill="none" stroke="#25D0A6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 10"/>
+    <path d="M-190 0H-120L-95-58L-55 62L-15-96L25 48L55-30L80 0H190" fill="none" stroke="#25D0A6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle r="56" fill="#0F1B1A" stroke="#25D0A6" stroke-opacity="0.7" stroke-width="2"/>
+    <path d="M0-20c-8-14-32-14-32 6 0 16 22 30 32 38 10-8 32-22 32-38 0-20-24-20-32-6z" fill="#25D0A6" fill-opacity="0.9"/>
+    <g fill="#1A2B28" stroke="#FFFFFF" stroke-opacity="0.16">
+      <circle cx="-190" cy="0" r="26"/>
+      <circle cx="190" cy="0" r="26"/>
+      <circle cx="0" cy="-150" r="22"/>
+      <circle cx="0" cy="150" r="22"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#C8D6D2" text-anchor="middle">
+      <text x="-190" y="-42">CARE</text>
+      <text x="190" y="-42">FITNESS</text>
+      <text x="0" y="194">WELLNESS</text>
+    </g>
+  </g>
+
+  <text x="70" y="668" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="40" fill="#FFFFFF">ENDOD</text>
+  <text x="70" y="702" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.55">DIGITAL HEALTH PLATFORM</text>
+</svg>

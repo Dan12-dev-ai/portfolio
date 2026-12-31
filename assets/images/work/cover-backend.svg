@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Backend and API Engineering cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141B28"/><stop offset="1" stop-color="#1B1A20"/></linearGradient>
+    <radialGradient id="glow" cx="80%" cy="24%" r="52%"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.32"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/></pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <text x="70" y="86" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="#3B82F6">BACKEND &amp; API ENGINEERING</text>
+  <text x="1130" y="86" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.45">SECURE BY DESIGN</text>
+
+  <g transform="translate(80 170)">
+    <text x="0" y="20" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.45">ENDPOINTS</text>
+    <g font-family="Courier New, monospace" font-size="22" fill="#E8EDF5">
+      <rect x="0" y="42" width="430" height="62" rx="10" fill="#1B2534" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <text x="24" y="80" fill="#22C55E">POST</text><text x="104" y="80">/api/contact</text>
+      <rect x="0" y="120" width="430" height="62" rx="10" fill="#1B2534" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <text x="24" y="158" fill="#60A5FA">GET</text><text x="104" y="158">/api/health</text>
+      <rect x="0" y="198" width="430" height="62" rx="10" fill="#1B2534" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <text x="24" y="236" fill="#22C55E">POST</text><text x="104" y="236">/api/auth/verify</text>
+    </g>
+    <g transform="translate(500 20)">
+      <rect x="0" y="0" width="510" height="270" rx="16" fill="#121822" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <circle cx="28" cy="28" r="6" fill="#FF5F57"/><circle cx="50" cy="28" r="6" fill="#FEBC2E"/><circle cx="72" cy="28" r="6" fill="#28C840"/>
+      <g font-family="Courier New, monospace" font-size="20" fill="#9FB3CC">
+        <text x="28" y="84">{</text>
+        <text x="52" y="116" fill="#82B1FF">"ok"</text><text x="112" y="116">: </text><text x="140" y="116" fill="#22C55E">true</text><text x="188" y="116">,</text>
+        <text x="52" y="148" fill="#82B1FF">"status"</text><text x="148" y="148">: </text><text x="176" y="148" fill="#FFD166">"validated"</text><text x="306" y="148">,</text>
+        <text x="52" y="180" fill="#82B1FF">"method"</text><text x="148" y="180">: </text><text x="176" y="180" fill="#FFD166">"POST"</text><text x="266" y="180">,</text>
+        <text x="52" y="212" fill="#82B1FF">"rate_limit"</text><text x="176" y="212">: </text><text x="204" y="212" fill="#22C55E">true</text>
+        <text x="28" y="244">}</text>
+      </g>
+    </g>
+  </g>
+
+  <text x="70" y="668" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="36" fill="#FFFFFF">BACKEND &amp; APIs</text>
+  <text x="70" y="702" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.55">VALIDATION · SECURITY · CLEAR STRUCTURE</text>
+</svg>

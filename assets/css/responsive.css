@@ -1,0 +1,557 @@
+/* ==========================================================================
+   Responsive rules: desktop -> laptop -> tablet -> mobile
+   ========================================================================== */
+
+/* ---------- Large laptops ---------- */
+@media (max-width: 1180px) {
+    .header-inner {
+        width: min(100% - 56px, 1440px);
+    }
+
+    .nav-list {
+        gap: 24px;
+    }
+
+    .nav-link {
+        font-size: 15.5px;
+    }
+
+    .expertise-list {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .expertise-card {
+        flex: 1 1 calc(50% - 20px);
+        max-width: none;
+    }
+
+    .expertise-card + .expertise-card {
+        margin-left: 0;
+    }
+
+    .expertise-card:nth-child(2),
+    .expertise-card:nth-child(3) {
+        margin-top: 0;
+    }
+
+    .expertise-card:nth-child(3) {
+        flex-basis: 100%;
+    }
+}
+
+/* ---------- Tablets (landscape) ---------- */
+@media (max-width: 1024px) {
+    .work-grid,
+    .two-col,
+    .company-panel,
+    .page-hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .work-lead {
+        max-width: 640px;
+    }
+
+    .about-portrait {
+        width: min(62vw, 280px);
+    }
+
+    .build-grid,
+    .philosophy-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-panel {
+        padding-bottom: 48px;
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* ---------- Tablets (portrait) / mobile navigation ---------- */
+@media (max-width: 860px) {
+    :root {
+        --header-h: 76px;
+    }
+
+    .site-header.is-scrolled {
+        height: 68px;
+    }
+
+    .header-inner {
+        width: min(100% - 36px, 1440px);
+        justify-content: flex-start;
+        gap: 14px;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+    }
+
+    .site-nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 110;
+        width: min(84vw, 360px);
+        height: 100vh;
+        height: 100dvh;
+        padding: 96px 30px 40px;
+        background: #131217;
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: -24px 0 60px rgba(0, 0, 0, 0.5);
+        transform: translateX(100%);
+        visibility: hidden;
+        overflow-y: auto;
+    }
+
+    .site-nav.is-open {
+        transform: none;
+        visibility: visible;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .nav-list li {
+        width: 100%;
+    }
+
+    .nav-link {
+        width: 100%;
+        padding: 13px 0;
+        font-size: 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-num {
+        position: static;
+        order: 3;
+        margin-left: auto;
+        font-size: 11px;
+        padding-top: 4px;
+    }
+
+    .nav-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 105;
+        background: rgba(6, 7, 10, 0.62);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s;
+    }
+
+    body.nav-open .nav-backdrop {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    body.nav-open {
+        overflow: hidden;
+    }
+
+    body.nav-open .nav-toggle-lines {
+        background: transparent;
+    }
+
+    body.nav-open .nav-toggle-lines::before {
+        transform: translateY(-6px) rotate(45deg);
+    }
+
+    body.nav-open .nav-toggle-lines::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 16px;
+        height: 2px;
+        background: #fff;
+        border-radius: 2px;
+        transform: rotate(-45deg);
+    }
+
+    /* Header stays above the panel so the close button stays usable */
+    .site-header {
+        z-index: 130;
+    }
+
+    .site-header:not(.is-scrolled) .brand,
+    .site-header:not(.is-scrolled) .nav-toggle {
+        position: relative;
+        z-index: 135;
+    }
+
+    /* Hero */
+    .hero {
+        padding-top: calc(var(--header-h) + 30px);
+        padding-bottom: 86px;
+    }
+
+    .hero-orb {
+        top: 12%;
+        right: 8%;
+        opacity: 0.85;
+    }
+
+    .hero-shape--cube-a {
+        left: 4%;
+        top: 13%;
+    }
+
+    .hero-shape--cube-b {
+        right: 3%;
+        bottom: 10%;
+    }
+
+    .hero-shape--ring {
+        left: 8%;
+        bottom: 24%;
+    }
+
+    .hero-portrait {
+        width: clamp(150px, 42vw, 210px);
+    }
+
+    .hero-role {
+        margin-top: 18px;
+        max-width: 620px;
+    }
+
+    /* Sections */
+    .section {
+        padding: 68px 0;
+    }
+
+    .bg-code {
+        font-size: 11px;
+        opacity: 0.8;
+    }
+
+    .expertise-list {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .expertise-card,
+    .expertise-card:nth-child(2),
+    .expertise-card:nth-child(3) {
+        flex: 1 1 auto;
+        max-width: none;
+        margin: 0;
+    }
+
+    .expertise-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .expertise-full {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .expertise-block--last {
+        grid-column: auto;
+    }
+
+    .projects-grid {
+        gap: 22px;
+    }
+
+    .project-card:nth-child(even) {
+        margin-top: 24px;
+    }
+
+    .quote-section {
+        padding: 64px 0;
+    }
+
+    /* Experience */
+    .exp-trigger {
+        padding: 18px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .exp-side {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .exp-panel-content {
+        padding: 18px 20px 24px;
+    }
+
+    .exp-focus {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* Footer */
+    .footer-inner {
+        gap: 28px;
+    }
+
+    .footer-bottom {
+        justify-content: flex-start;
+    }
+
+    .scroll-top {
+        right: 16px;
+        bottom: 16px;
+        width: 42px;
+        height: 42px;
+    }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+    .container,
+    .container--wide,
+    .hero-inner,
+    .footer-inner,
+    .footer-bottom {
+        width: min(100% - 36px, var(--container));
+    }
+
+    .section {
+        padding: 56px 0;
+    }
+
+    .section-head {
+        margin-bottom: 34px;
+    }
+
+    .section-title {
+        font-size: clamp(2rem, 9vw, 2.7rem);
+    }
+
+    .hero {
+        padding-bottom: 80px;
+    }
+
+    .hero-name {
+        font-size: clamp(2.1rem, 10.5vw, 3.1rem);
+        letter-spacing: -0.02em;
+    }
+
+    .hero-role {
+        font-size: 0.7rem;
+        letter-spacing: 0.09em;
+        line-height: 2;
+    }
+
+    .hero-quote {
+        font-size: 0.98rem;
+    }
+
+    .social-pill {
+        padding: 7px 12px;
+        font-size: 11px;
+    }
+
+    .expertise-card {
+        padding: 24px 20px 26px;
+    }
+
+    .expertise-top {
+        gap: 12px;
+    }
+
+    .expertise-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .expertise-card-title {
+        font-size: 19px;
+    }
+
+    .quote-section {
+        padding: 54px 0;
+    }
+
+    .quote-text {
+        font-size: clamp(1.3rem, 6.2vw, 1.7rem);
+    }
+
+    .work-title {
+        font-size: clamp(3rem, 15vw, 4.2rem);
+    }
+
+    .work-filters {
+        gap: 12px 18px;
+        margin-top: 40px;
+        padding-top: 20px;
+    }
+
+    .filter-label {
+        flex-basis: 100%;
+    }
+
+    .filter-btn {
+        font-size: 13px;
+    }
+
+    .projects-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        padding-bottom: 0;
+    }
+
+    .project-card:nth-child(even) {
+        margin-top: 0;
+    }
+
+    .project-body {
+        padding: 18px 18px 20px;
+    }
+
+    .featured-actions .btn,
+    .modal-actions .btn {
+        width: 100%;
+    }
+
+    .experience-list {
+        gap: 12px;
+    }
+
+    .exp-role {
+        font-size: 0.98rem;
+    }
+
+    .contact-panel {
+        padding: 48px 20px 36px;
+    }
+
+    .contact-tile {
+        padding: 36px 20px 40px;
+    }
+
+    .form-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .form-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .form-footer .btn {
+        width: 100%;
+    }
+
+    .footer-inner {
+        grid-template-columns: minmax(0, 1fr);
+        padding-bottom: 32px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    /* About page */
+    .page-hero {
+        padding-top: calc(var(--header-h) + 36px);
+        padding-bottom: 36px;
+    }
+
+    .page-title {
+        font-size: clamp(2.2rem, 11vw, 3rem);
+    }
+
+    .about-portrait {
+        width: min(58vw, 230px);
+    }
+
+    .build-grid,
+    .philosophy-grid,
+    .pillars {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .company-panel {
+        padding: 22px 18px;
+    }
+
+    .expertise-block {
+        padding: 22px 18px;
+    }
+
+    .testimonial-controls {
+        display: flex;
+    }
+
+    .testimonial-track {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 8px;
+    }
+
+    .testimonial-tile {
+        flex: 0 0 86%;
+        scroll-snap-align: start;
+    }
+
+    .modal-cover img {
+        aspect-ratio: 16 / 10;
+    }
+}
+
+/* ---------- Small mobile ---------- */
+@media (max-width: 420px) {
+    .brand {
+        font-size: 20px;
+    }
+
+    .hero-portrait {
+        width: 150px;
+    }
+
+    .hero-name {
+        font-size: clamp(1.8rem, 10vw, 2.4rem);
+    }
+
+    .scroll-cue {
+        bottom: 16px;
+    }
+
+    .work-title {
+        font-size: clamp(2.7rem, 15vw, 3.4rem);
+    }
+
+    .contact-title {
+        font-size: clamp(1.75rem, 8.4vw, 2.2rem);
+    }
+
+    .contact-email {
+        font-size: 0.98rem;
+    }
+
+    .skill-chip {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,112 @@
+/* ==========================================================================
+   Motion: hero ambience, reveal-on-scroll, modal, and reduced-motion rules
+   ========================================================================== */
+
+@keyframes orb-breathe {
+    0%, 100% { transform: scale(1) translateY(0); filter: brightness(1); }
+    50% { transform: scale(1.06) translateY(-8px); filter: brightness(1.12); }
+}
+
+@keyframes drift-a {
+    0%, 100% { transform: rotate(-14deg) translateY(0); }
+    50% { transform: rotate(-9deg) translateY(-16px); }
+}
+
+@keyframes drift-b {
+    0%, 100% { transform: rotate(18deg) translateY(0); }
+    50% { transform: rotate(12deg) translateY(14px); }
+}
+
+@keyframes float-soft {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes spin-slow {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes wheel {
+    0% { opacity: 0; transform: translateY(-4px); }
+    35% { opacity: 1; }
+    70% { opacity: 0; transform: translateY(9px); }
+    100% { opacity: 0; transform: translateY(9px); }
+}
+
+@keyframes pulse-dot {
+    0% { box-shadow: 0 0 0 0 rgba(53, 197, 232, 0.55); }
+    70% { box-shadow: 0 0 0 9px rgba(53, 197, 232, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(53, 197, 232, 0); }
+}
+
+@keyframes modal-in {
+    from { opacity: 0; transform: translateY(18px) scale(0.985); }
+    to { opacity: 1; transform: none; }
+}
+
+/* Reveal on scroll (only hidden when JavaScript is active) */
+.js .reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition:
+        opacity 0.75s ease,
+        transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--reveal-delay, 0s);
+}
+
+.js .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* Hero entrance */
+.js .hero-portrait {
+    animation: hero-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both, float-soft 8s ease-in-out 1s infinite;
+}
+
+.js .hero-name {
+    animation: hero-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.12s both;
+}
+
+.js .hero-role {
+    animation: hero-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.24s both;
+}
+
+.js .hero-quote {
+    animation: hero-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.32s both;
+}
+
+.js .hero-social {
+    animation: hero-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.4s both;
+}
+
+@keyframes hero-in {
+    from { opacity: 0; transform: translateY(22px); }
+    to { opacity: 1; transform: none; }
+}
+
+/* Mobile navigation panel slide */
+.site-nav {
+    transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0.4s;
+}
+
+/* Smooth image hover zoom is handled in style.css */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+    }
+
+    .js .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
